@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Gradient Artisan",
+  "description": "A creative tool that leverages the Gemini API to generate beautiful CSS gradients from natural language descriptions. Describe a mood, a scene, or a color palette, and watch as AI crafts a unique gradient for your projects.",
+  "requestFramePermissions": []
+}
